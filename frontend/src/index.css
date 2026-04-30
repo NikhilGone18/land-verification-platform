@@ -1,0 +1,51 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color-scheme: light;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  @apply bg-sand text-ink font-body antialiased;
+  background-image: radial-gradient(circle at top, rgba(31, 111, 93, 0.12), transparent 26%), linear-gradient(180deg, rgba(255,255,255,0.95), rgba(245,241,232,0.98));
+}
+
+.dark body {
+  @apply bg-night text-white;
+  background-image: radial-gradient(circle at top, rgba(180, 83, 9, 0.16), transparent 24%), linear-gradient(180deg, rgba(9,17,31,1), rgba(6,12,24,0.98));
+}
+
+#root {
+  min-height: 100vh;
+}
+
+.section-shell {
+  @apply mx-auto w-full max-w-7xl px-4 sm:px-6 lg:px-8;
+}
+
+.card-surface {
+  @apply rounded-3xl border border-white/40 bg-white/75 backdrop-blur-xl shadow-glow dark:border-white/10 dark:bg-white/5;
+}
+
+.text-gradient {
+  background: linear-gradient(135deg, #1f6f5d 0%, #0f172a 40%, #b45309 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.dark .text-gradient {
+  background: linear-gradient(135deg, #d8e2dc 0%, #f5f1e8 45%, #f59e0b 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.leaflet-container {
+  height: 100%;
+  width: 100%;
+  border-radius: 1.5rem;
+}
